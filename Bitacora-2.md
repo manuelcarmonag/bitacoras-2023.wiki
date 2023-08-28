@@ -1,6 +1,6 @@
 #  Bitacora 2 
 ##  Resumen actividades hechas
-En esta capacitacion lo que se hizo fue empezar a trabajar con ubutntu, abriendo una pestaña de comandos en la cual se empezo a trabajar con distintos comandos, donde se aprendio a explorar carpetas, a cambiar del terminal del computador y del duckiebot, a trabajar sin conexion de un cable de ethernet mediante una conexión creada mediante hotspot, a crear y cambiar archivos, y a crear los archivos necesarios para testear el duckiebot.
+En esta capacitacion lo que se hizo fue empezar a trabajar con ubuntu, abriendo una pestaña de comandos en la cual se empezo a trabajar con distintos comandos, donde se aprendio a explorar carpetas, a cambiar del terminal del computador y del duckiebot, a trabajar sin conexion de un cable de ethernet mediante una conexión creada mediante hotspot, a crear y cambiar archivos, y a crear los archivos necesarios para testear el duckiebot.
 ## Desafio semanal
 En teoria era el poder realizar un test de velocidad(¡Sin chocar la torre de agua que costo el 90% del presupuesto de duckietown!), pero debido a la falta de tiempo se dejo para la proxima semana.
 ## Dificultades
