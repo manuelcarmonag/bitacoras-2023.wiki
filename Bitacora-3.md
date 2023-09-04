@@ -1,5 +1,3 @@
-![alt text][logo]
-[logo]:https://github.com/Duckietown-Chile/bitacoras-2023/blob/main/img/duckietown_engineering_chile.png ""
 # Bitacora 3
 ## Resumen actividades realizadas
 En esta capacitacion se trato pirncipalmente de porgramar al duckiebot para que este pudiera realizar un test de velocidad, usando para este fin topicos,subscribers y publishers y Ros.Tambien se repasaron que significaban estos conceptos.
