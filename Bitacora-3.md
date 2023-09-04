@@ -1,4 +1,4 @@
-!(https://github.com/manuelcarmonag/bitacoras-2023/tree/main/img/duckietown_engineering_chile.png)
+(https://github.com/manuelcarmonag/bitacoras-2023/tree/main/img/duckietown_engineering_chile.png)
 
 # Bitacora 3
 ## Resumen actividades realizadas
